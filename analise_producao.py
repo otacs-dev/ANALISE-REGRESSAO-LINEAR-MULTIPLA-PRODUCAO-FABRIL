@@ -215,3 +215,5 @@ print(f"   Máquinas=12 | Trabalhadores=25 | Horas=10 | Feriado=0")
 print(f"   Produção estimada: {pred:,.0f} unidades")
 print("=" * 65)
 print("\n   Análise concluída com sucesso.")
+
+# ════════════════════════════════════════════════════════════
